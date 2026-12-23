@@ -1,0 +1,42 @@
+using System;
+					
+public class Program
+{
+	public static void Main()
+	{
+	
+		
+		int[] numeros = new int[10];
+		
+		int par = 0;
+		int impar = 0;
+		int somaPares = 0;
+		for(int i = 0; i < numeros.Length; i++){
+			Console.WriteLine("Digite um numero: ");
+			numeros[i] = int.Parse(Console.ReadLine());
+		}
+		
+		for(int i = 0; i < numeros.Length; i++){
+			if(numeros[i] % 2 == 0){
+				Console.Write(numeros[i] + " ");
+				somaPares = numeros[i] + somaPares;
+				par++;
+			}
+			else{
+				impar++;
+			}
+		}
+		Console.WriteLine(" ");
+
+		/*for(int i = 0; i < numeros.Length; i++){
+			if(numeros[i] % 2 != 0){
+				Console.Write(numeros[i] + " ");
+				impar++;
+			}
+		}*/
+			Console.WriteLine(" ");
+			Console.WriteLine("Numero de numeros pares: " + par);
+			Console.WriteLine("Numero de numeros impares: " + impar);
+			Console.WriteLine("Os numeros pares somados resultam em: " + somaPares);
+	}
+}
